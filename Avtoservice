@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Авто Блог | Ремонт и советы</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f2f2f2;
+    }
+
+    header {
+      background: #1a1a1a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .post {
+      background: white;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+    .post img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #1a1a1a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🚗 Авто Блог</h1>
+  <p>Ремонт, советы и обслуживание автомобилей</p>
+</header>
+
+<nav>
+  <a href="#">Главная</a>
+  <a href="#">Советы</a>
+  <a href="#">Обо мне</a>
+  <a href="#">Контакты</a>
+</nav>
+
+<div class="container">
+
+  <div class="post">
+    <h2>Когда менять масло в двигателе?</h2>
+    <img src="https://images.unsplash.com/photo-1515923256482-1c04580b477c">
+    <p>Рекомендуется менять масло каждые 8 000–10 000 км. Это продлевает жизнь двигателя.</p>
+  </div>
+
+  <div class="post">
+    <h2>Почему машина плохо заводится?</h2>
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+    <p>Основные причины: аккумулятор, свечи зажигания или стартер.</p>
+  </div>
+
+  <div class="post">
+    <h2>Топ-5 советов по уходу за авто</h2>
+    <p>
+      ✔ Проверяй масло<br>
+      ✔ Следи за шинами<br>
+      ✔ Меняй фильтры<br>
+      ✔ Не игнорируй шумы<br>
+      ✔ Делай ТО вовремя
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Авто Блог</p>
+</footer>
+
+</body>
+</html>
